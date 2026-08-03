@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
-import { Montserrat } from "next/font/google";
+import { MuseoModerno } from "next/font/google";
 import "./globals.css";
 
-const montserrat = Montserrat({
-  variable: "--font-montserrat",
+const museoModerno = MuseoModerno({
+  variable: "--font-museo-moderno",
   subsets: ["latin"],
 });
 
@@ -19,7 +19,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${montserrat.variable} h-full antialiased`}>
+    <html lang="en" className={`${museoModerno.variable} h-full antialiased`}>
       <body className="min-h-full flex flex-col pb-4">{children}</body>
     </html>
   );
