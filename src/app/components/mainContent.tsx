@@ -13,14 +13,28 @@ export const MainContent = () => {
     setStep(step + 1);
   };
 
+  const handlePreviousStep = () => {
+    setStep(step - 1);
+  };
+
   if (step === 1) {
     return <Intro handleNextStep={handleNextStep} />;
   }
   if (step === 2) {
-    return <StepOne handleNextStep={handleNextStep} />;
+    return (
+      <StepOne
+        handleNextStep={handleNextStep}
+        handlePreviousStep={handlePreviousStep}
+      />
+    );
   }
   if (step === 3) {
-    return <StepTwo handleNextStep={handleNextStep} />;
+    return (
+      <StepTwo
+        handleNextStep={handleNextStep}
+        handlePreviousStep={handlePreviousStep}
+      />
+    );
   }
   if (step === 4) {
     return <Report />;
