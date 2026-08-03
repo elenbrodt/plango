@@ -38,7 +38,6 @@ export default function Login() {
       setLoading(false);
       return;
     }
-    // resetZoom();
     router.push("/");
     router.refresh();
   };
@@ -47,7 +46,7 @@ export default function Login() {
     e.preventDefault();
     setLoading(true);
     const { error } = await supabase.auth.resetPasswordForEmail(email, {
-      redirectTo: "https://calculadora.zoomtributario.com/reset-password",
+      redirectTo: "https://", /// console
     });
 
     if (error) {
@@ -125,11 +124,6 @@ export default function Login() {
                 <p>
                   Verifique a sua pasta de spam ou lixo eletrônico. O link
                   expira em alguns minutos por motivos de segurança.
-                </p>
-                <p className="font-medium text-slate-700 mt-2 mb-1">Dúvidas?</p>
-                <p>
-                  Entre em contato com o nosso suporte
-                  suporte@zoomtributario.com
                 </p>
               </div>
             </div>

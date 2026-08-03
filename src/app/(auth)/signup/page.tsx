@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { useRouter, useSearchParams } from "next/navigation";
+import { useRouter } from "next/navigation";
 import { Bounce, toast, ToastContainer } from "react-toastify";
 import { FiEye, FiEyeOff } from "react-icons/fi";
 import logo from "../../../assets/logo.png";
@@ -16,15 +16,10 @@ export default function Cadastro() {
   const router = useRouter();
   const [loading, setLoading] = useState(false);
   const [showPassword, setShowPassword] = useState(false);
-  const searchParams = useSearchParams();
-  const search = searchParams.get("wp");
 
   const [form, setForm] = useState({
     nome: "",
     email: "",
-    empresa: "",
-    parceiro: "",
-    cnpj: "",
     password: "",
   });
 
@@ -106,23 +101,11 @@ export default function Cadastro() {
 
         <div className="z-10 flex flex-col w-full items-center py-4 2xl:py-10 gap-y-0 lg:gap-y-4">
           <div
-            className={`w-full max-w-md md:max-w-lg animate-fade-in border-0 shadow-2xl bg-white rounded-2xl ${search ? "py-3" : "py-10"}`}
+            className={`w-full max-w-md md:max-w-lg animate-fade-in border-0 shadow-2xl bg-white rounded-2xl py-10`}
           >
             <div className="w-full mx-auto flex justify-center pb-4 2xl:pb-8 gap-x-4">
               <Image src={logo} alt="Plango-logo" className="w-80" />
             </div>
-
-            {search && (
-              <div className="flex flex-col gap-y-1 px-3 md:px-10 pb-4 2xl:px-14 2xl:pb-6">
-                <p className="text-lg 2xl:text-xl text-stone-800 text-center font-semibold ">
-                  Descubra se vale optar pelo Simples Híbrido em setembro
-                </p>
-                <p className="text-sm 2xl:text-base text-stone-500 text-center md:px-8">
-                  Crie seu acesso gratuito e faça sua 1ª simulação em menos de 3
-                  minutos.
-                </p>
-              </div>
-            )}
 
             <form onSubmit={handleSignUp}>
               <div className="space-y-4 px-5 sm:px-14 lg:px-18 2xl:px-14 pb-5">
