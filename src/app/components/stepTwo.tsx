@@ -166,7 +166,7 @@ export const StepTwo = ({
             <div className="col-span-2 flex justify-end">
               <Button
                 onClick={handleAddItem}
-                className="bg-secondary text-primary font-semibold hover:text-secondary hover:bg-primary/80"
+                className="bg-secondary text-primary h-fit font-semibold hover:text-secondary hover:bg-primary/80"
               >
                 Adicionar
               </Button>
@@ -174,7 +174,7 @@ export const StepTwo = ({
           </div>
 
           {/* Lista incremental */}
-          <div className="flex flex-col gap-4 bg-slate-200 py-4 px-8 rounded-lg w-full overflow-y-auto max-h-96 ">
+          <div className="flex flex-col gap-4 bg-slate-200 py-4 px-8 rounded-lg w-full overflow-y-auto max-h-96 lg:max-h-72 ">
             <h4 className="text-xl font-bold text-primary text-center">
               Lista de Desejos
             </h4>

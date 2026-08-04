@@ -317,7 +317,7 @@ export const Report = () => {
             return (
               <Card
                 key={mes.mes}
-                className="flex-1 flex flex-col gap-2 2xl:gap-3 w-full  md:w-64 py-2 border border-primary/40 shadow-lg justify-baseline"
+                className="flex-1 flex flex-col gap-2 2xl:gap-3 min-w-56 py-2 border border-primary/40 shadow-lg justify-baseline"
               >
                 <p className="text-center bg-primary/20 px-4 py-1 rounded-md text-gray-800 font-semibold">
                   {mes.mes} - {getNomeMesReal(index + 1)}
