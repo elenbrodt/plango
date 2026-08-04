@@ -20,6 +20,7 @@ export interface Diagnostico {
   sobraMensalInicial: number;
   totalWishlist: number;
   mesesParaConclusao: string;
+  itensNaoPlanejados: Compra[];
 }
 
 export interface PlanejamentoFinanceiro {
@@ -32,6 +33,7 @@ const planejamentoFinanceiroInitialState: PlanejamentoFinanceiro = {
     sobraMensalInicial: 0,
     totalWishlist: 0,
     mesesParaConclusao: "",
+    itensNaoPlanejados: [],
   },
   cronograma: [],
 };
