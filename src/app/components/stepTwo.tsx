@@ -33,7 +33,7 @@ export const StepTwo = ({
   const [descontoAvista, setDescontoAvista] = useState("");
 
   const [listaDesejos, setListaDesejos] = useState<WishListItem[]>(
-    formData.wishlist,
+    formData.wishlist || [],
   );
   const [isSubmitting, setIsSubmitting] = useState(false);
   const { setData } = useReportDataStore();
@@ -89,15 +89,15 @@ export const StepTwo = ({
 
       handleNextStep();
     } catch (error) {
-      console.error("Erro ao gerar planejamento:", error);
       toast.error("Erro ao gerar planejamento. Tente novamente.");
+      console.error("Erro ao gerar planejamento:", error);
     } finally {
       setIsSubmitting(false);
     }
   };
 
   return (
-    <div className="flex flex-1 flex-col items-center justify-center w-full px-8 py-5">
+    <div className="flex flex-1 flex-col items-center justify-center w-full px-8 py-5 gap-y-2">
       <div className="flex flex-1 flex-col gap-4 items-center justify-center w-full max-w-4xl">
         <h3 className="text-2xl font-bold text-primary">Lista de Desejos</h3>
         <p className="max-w-xl">

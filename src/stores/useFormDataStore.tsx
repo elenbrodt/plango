@@ -8,17 +8,17 @@ export enum CondicaoPagamento {
 export type WishListItem = {
   id?: string;
   descricao: string;
-  valor: number;
-  desconto_avista_percentual?: number;
+  valor: number | null;
+  desconto_avista_percentual?: number | null;
   condicao_pagamento: CondicaoPagamento;
 };
 
 export type FormDataType = {
-  renda_mensal: number;
-  gastos_fixos: number;
-  faturas_cartao_previstas: number[];
-  parcelas_restantes: number;
-  wishlist: WishListItem[];
+  renda_mensal: number | null;
+  gastos_fixos: number | null;
+  faturas_cartao_previstas: number[] | null;
+  parcelas_restantes: number | null;
+  wishlist: WishListItem[] | null;
 };
 
 type FormDataStore = {
@@ -32,19 +32,20 @@ type FormDataStore = {
 
 const WishListItemInitialState = [
   {
-    descricao: "Bolsa de praia",
-    valor: 120,
-    desconto_avista_percentual: 0,
+    id: "1",
+    descricao: null,
+    valor: null,
+    desconto_avista_percentual: null,
     condicao_pagamento: CondicaoPagamento.AVISTA,
   },
 ];
 
 const FormDataInitialState = {
-  renda_mensal: 0.0,
-  gastos_fixos: 0.0,
-  faturas_cartao_previstas: [0, 0, 0],
-  parcelas_restantes: 0.0,
-  wishlist: WishListItemInitialState,
+  renda_mensal: null,
+  gastos_fixos: null,
+  faturas_cartao_previstas: null,
+  parcelas_restantes: null,
+  wishlist: null,
 };
 
 export const useFormDataStore = create<FormDataStore>()(

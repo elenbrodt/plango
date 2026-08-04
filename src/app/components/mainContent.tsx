@@ -5,9 +5,10 @@ import { Intro } from "./intro";
 import { StepOne } from "./step-one";
 import { StepTwo } from "./stepTwo";
 import { Report } from "./report";
+import { useStepStore } from "@/stores/useStepStore";
 
 export const MainContent = () => {
-  const [step, setStep] = useState(1);
+  const { step, setStep } = useStepStore();
 
   const handleNextStep = () => {
     setStep(step + 1);
