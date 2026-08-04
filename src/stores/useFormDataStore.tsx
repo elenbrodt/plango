@@ -30,20 +30,10 @@ type FormDataStore = {
   reset: () => void;
 };
 
-const WishListItemInitialState = [
-  {
-    id: "1",
-    descricao: null,
-    valor: null,
-    desconto_avista_percentual: null,
-    condicao_pagamento: CondicaoPagamento.AVISTA,
-  },
-];
-
 const FormDataInitialState = {
   renda_mensal: null,
   gastos_fixos: null,
-  faturas_cartao_previstas: null,
+  faturas_cartao_previstas: [],
   parcelas_restantes: null,
   wishlist: null,
 };
