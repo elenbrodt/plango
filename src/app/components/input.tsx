@@ -6,7 +6,7 @@ export type InputType = React.InputHTMLAttributes<HTMLInputElement> & {
   percentage?: boolean;
   error?: boolean;
 };
-export const Input = ({ label, className, ...rest }: InputType) => {
+export const Input = ({ label, className, percentage, ...rest }: InputType) => {
   return (
     <div className={"flex flex-col gap-y-2 w-full "}>
       <div className="flex justify-between items-center text-sm text-black">
@@ -24,6 +24,7 @@ export const Input = ({ label, className, ...rest }: InputType) => {
           placeholder="R$ 0,00"
           {...rest}
         />
+        {percentage && <span className="text-xs text-text ml-2">%</span>}
       </div>
     </div>
   );

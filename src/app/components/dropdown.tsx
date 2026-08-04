@@ -46,10 +46,10 @@ export default function DropdownUser() {
       <Menu>
         <MenuButton
           className={
-            "cursor-pointer w-full px-3 py-1 2xl:py-2 focus:outline-none text-text flex items-center justify-center rounded-lg gap-x-4 bg-secondary transition-colors duration-200 data-open:bg-secondary"
+            "cursor-pointer w-full px-3 py-1 2xl:py-2 focus:outline-none text-text flex items-center justify-center rounded-lg gap-x-4 bg-secondary hover:bg-secondary/90 transition-colors duration-200 data-open:bg-secondary"
           }
         >
-          <div className="rounded-full text-gray-500 lg:text-white font-bold bg-foreground lg:bg-primary w-7 h-7 2xl:w-9 2xl:h-9 flex items-center justify-center">
+          <div className="rounded-full text-gray-500 lg:text-white lg:bg-primary w-5 h-5 2xl:w-9 2xl:h-9 flex items-center justify-center">
             {user && user.email ? (
               <p className="text-xs md:text-sm 2xl:text-lg uppercase leading-none">
                 {nome[0]}

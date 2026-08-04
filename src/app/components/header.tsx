@@ -12,7 +12,11 @@ export const Header = () => {
       </Link>
 
       <div className="flex items-center gap-x-4">
-        <Button className={"bg-secondary text-nowrap"}>
+        <Button
+          className={
+            "bg-secondary text-nowrap py-1 text-sm font-semibold text-gray-800 hover:bg-secondary/90"
+          }
+        >
           Fazer upgrade do plano
         </Button>
         <DropdownUser />

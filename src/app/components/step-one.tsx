@@ -28,7 +28,7 @@ export const StepOne = ({
 
   return (
     <form
-      className="flex flex-1 flex-col items-center justify-center w-full px-8 py-5"
+      className="flex flex-1 flex-col items-center justify-center w-full px-8 py-5 gap-y-2"
       onSubmit={handleSubmit}
     >
       <div className="flex flex-1 flex-col gap-4 items-center justify-center w-full max-w-xl">

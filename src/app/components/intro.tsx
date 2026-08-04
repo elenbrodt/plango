@@ -19,7 +19,7 @@ export const Intro = ({ handleNextStep }: { handleNextStep: () => void }) => {
             1. Comece pelo seu cenário atual
           </p>
           <p className="text-lg font-semibold text-primary">
-            2. Informe os itens que você deseja na Lista de Desejo
+            2. Informe os itens que você deseja na Lista de Desejos
           </p>
           <p className="text-lg font-semibold text-primary">
             3. Receba o planejamento e cronograma para conseguir atender seu
