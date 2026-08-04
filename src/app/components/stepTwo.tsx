@@ -71,8 +71,8 @@ export const StepTwo = ({
     setIsSubmitting(true);
 
     const payload = {
-      renda_mensal: formData.renda_mensal,
-      gastos_fixos: formData.gastos_fixos,
+      renda_mensal: Number(formData.renda_mensal),
+      gastos_fixos: Number(formData.gastos_fixos),
       faturas_cartao_previstas: formData.faturas_cartao_previstas,
       wishlist: listaDesejos.map(({ id, ...item }) => item),
     };

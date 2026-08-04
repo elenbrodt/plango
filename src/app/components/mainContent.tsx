@@ -1,6 +1,5 @@
 "use client";
 
-import { useState } from "react";
 import { Intro } from "./intro";
 import { StepOne } from "./step-one";
 import { StepTwo } from "./stepTwo";

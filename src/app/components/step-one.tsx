@@ -94,7 +94,6 @@ export const StepOne = ({
                 <span className="text-sm text-nowrap">Mês 1</span>
                 <Input
                   label=""
-                  required
                   value={UseMoneyMask(faturas[0])}
                   onChange={(e) =>
                     handleFaturaChange(0, Number(formatFloat(e.target.value)))
@@ -105,7 +104,6 @@ export const StepOne = ({
                 <span className="text-sm text-nowrap">Mês 2</span>
                 <Input
                   label=""
-                  required
                   value={UseMoneyMask(faturas[1])}
                   onChange={(e) =>
                     handleFaturaChange(1, Number(formatFloat(e.target.value)))
@@ -116,7 +114,6 @@ export const StepOne = ({
                 <span className="text-sm text-nowrap">Mês 3</span>
                 <Input
                   label=""
-                  required
                   value={UseMoneyMask(faturas[2])}
                   onChange={(e) =>
                     handleFaturaChange(2, Number(formatFloat(e.target.value)))
