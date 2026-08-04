@@ -104,7 +104,7 @@ export const StepTwo = ({
           Informe seus Itens Desejados na Lista de Desejos. Agora você informa
           quais itens você está desejando adquirir nos próximos meses.
         </p>
-        <div className="flex gap-2 w-full">
+        <div className="flex gap-2 w-full flex-col md:flex-row">
           {/* Formulário do item */}
           <div className="grid grid-cols-2 gap-4 bg-slate-200 py-4 px-8 rounded-lg w-full">
             <div>
@@ -174,7 +174,7 @@ export const StepTwo = ({
           </div>
 
           {/* Lista incremental */}
-          <div className="flex flex-col gap-4 bg-slate-200 py-4 px-8 rounded-lg w-full overflow-y-auto max-h-[40vh] ">
+          <div className="flex flex-col gap-4 bg-slate-200 py-4 px-8 rounded-lg w-full overflow-y-auto max-h-96 ">
             <h4 className="text-xl font-bold text-primary text-center">
               Lista de Desejos
             </h4>

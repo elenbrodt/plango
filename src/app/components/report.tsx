@@ -223,27 +223,27 @@ export const Report = () => {
 
   return (
     <div className="flex flex-col gap-2 w-full px-2 xl:px-8 py-2 xl:py-4">
-      <div className="flex-1 flex items-center">
-        <h3 className="text-2xl font-bold text-primary text-center w-full pl-12">
+      <div className="flex-1 flex items-center flex-col-reverse gap-y-4 lg:flex-row mt-0 lg:mt-2">
+        <h3 className="text-2xl font-bold text-primary text-center w-full lg:pl-12">
           Resultado e cronograma
         </h3>
-        <div className="flex gap-2 justify-center self-end w-fit flex-wrap lg:flex-nowrap">
+        <div className="flex gap-2 justify-center self-end w-fit ">
           <Button className="text-nowrap text-sm py-1">Compartilhar</Button>
           <Button
-            className="text-nowrap text-sm py-1"
+            className="lg:text-nowrap text-sm py-1 px-2"
             onClick={() => {
               reset();
               setStep(1);
             }}
           >
-            Fazer novo planejamento
+            Novo planejamento
           </Button>
         </div>
       </div>
 
       {/* Linha 1: Pizza + Cards de resumo */}
-      <div className="flex gap-4 w-full items-center">
-        <div className="flex flex-col">
+      <div className="flex gap-4 w-full items-center flex-wrap">
+        <div className="flex flex-col w-full md:w-1/4 items-center">
           <p className="text-base font-semibold text-primary text-center">
             Distribuição
           </p>
@@ -308,8 +308,8 @@ export const Report = () => {
       </div>
 
       {/* Linha 2: Cards de mês + gráfico de linha */}
-      <div className="flex gap-4 w-full items-stretch justify-between">
-        <div className="flex gap-4 w-full items-stretch overflow-x-auto">
+      <div className="flex gap-4 w-full items-stretch justify-between flex-col md:flex-row">
+        <div className="flex gap-4 w-full md:max-w-1/2 items-stretch overflow-x-auto">
           {cronograma.map((mes, index) => {
             const status = getMonthStatus(cronograma, index);
             const config = STATUS_CONFIG[status];
@@ -317,7 +317,7 @@ export const Report = () => {
             return (
               <Card
                 key={mes.mes}
-                className="flex-1 flex flex-col gap-2 2xl:gap-3 min-w-64 py-2 border border-primary/40 shadow-lg justify-baseline"
+                className="flex-1 flex flex-col gap-2 2xl:gap-3 w-full  md:w-64 py-2 border border-primary/40 shadow-lg justify-baseline"
               >
                 <p className="text-center bg-primary/20 px-4 py-1 rounded-md text-gray-800 font-semibold">
                   {mes.mes} - {getNomeMesReal(index + 1)}
@@ -369,7 +369,7 @@ export const Report = () => {
           })}
         </div>
 
-        <div className="rounded-lg p-3 w-64 shrink-0 flex flex-col gap-5 border border-primary/40">
+        <div className="rounded-lg p-3 w-full md:max-w-1/2 shrink-0 flex flex-col gap-5 border border-primary/40">
           <p className="text-base font-semibold text-primary text-center">
             Evolução do Saldo
           </p>
