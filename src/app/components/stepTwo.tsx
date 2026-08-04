@@ -33,7 +33,7 @@ export const StepTwo = ({
   const [descontoAvista, setDescontoAvista] = useState("");
 
   const [listaDesejos, setListaDesejos] = useState<WishListItem[]>(
-    formData.wishlist,
+    formData.wishlist || [],
   );
   const [isSubmitting, setIsSubmitting] = useState(false);
   const { setData } = useReportDataStore();

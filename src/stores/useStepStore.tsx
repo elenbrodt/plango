@@ -13,7 +13,7 @@ export const useStepStore = create<StepType>()(
       setStep: (step: number) => set({ step: step }),
     }),
     {
-      name: "sidebar-storage", // chave no localStorage
+      name: "step-storage", // chave no localStorage
     },
   ),
 );
