@@ -27,7 +27,7 @@ export const Intro = ({ handleNextStep }: { handleNextStep: () => void }) => {
           </p>
         </div>
       </div>
-      <div className="self-end">
+      <div className="self-end mt-4">
         <Button onClick={handleNextStep}>Vamos começar!</Button>
       </div>
     </div>

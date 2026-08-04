@@ -39,7 +39,7 @@ export const StepOne = ({
         </p>
 
         <div className="flex flex-col gap-4 bg-slate-200 py-4 px-8 rounded-lg w-full">
-          <div className="flex w-full justify-between">
+          <div className="flex w-full justify-between flex-wrap">
             <div className="flex flex-col gap-2">
               <p className="text-lg font-semibold text-primary">Renda:</p>
               <p className="text-sm text-text/70 max-w-52">
@@ -58,7 +58,7 @@ export const StepOne = ({
             </div>
           </div>
           <hr className="border-slate-300" />
-          <div className="flex w-full justify-between">
+          <div className="flex w-full justify-between flex-wrap">
             <div className="flex flex-col gap-2">
               <p className="text-lg font-semibold text-primary">
                 Gastos fixos:
@@ -79,7 +79,7 @@ export const StepOne = ({
             </div>
           </div>
           <hr className="border-slate-300" />
-          <div className="flex w-full justify-between">
+          <div className="flex w-full justify-between flex-wrap gap-y-2">
             <div className="flex flex-col gap-2">
               <p className="text-lg font-semibold text-primary">
                 Faturas previstas do cartão:
@@ -124,7 +124,7 @@ export const StepOne = ({
           </div>
         </div>
       </div>
-      <div className="flex w-full justify-between">
+      <div className="flex w-full justify-between mt-2 md:mt-0">
         <Button onClick={handlePreviousStep}>Voltar</Button>
         <Button type="submit" onSubmit={handleSubmit}>
           Próximo
