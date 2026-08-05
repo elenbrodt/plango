@@ -3,7 +3,7 @@
   <img src=".\src\assets\logo.png" width="200" alt="Plango Logo" /></a>
 </p> 
 
-<h1 align="center"><strong>Frontend</strong></h1>
+##Frontend
 
 > **Plataforma de Planejamento Financeiro para Wishlists e Compras Inteligentes**
 
